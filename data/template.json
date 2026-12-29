@@ -1,0 +1,4 @@
+{"chapterId":"chapter-01","chapterTitle":"Exact title","hardest":"last",
+ "sections":[{"sectionId":"sec-1","sectionTitle":"Exact section title","questions":[
+  {"number":1,"part":"a","question":"Question text, fractions as {1/2}","answer":null,"accept":null,
+   "helpExplanation":"Text, or [image-name] for data/img/chapter-01-image-name.jpg","workedExample":null,"sourcePage":1}]}]}

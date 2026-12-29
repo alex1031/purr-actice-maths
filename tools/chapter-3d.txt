@@ -1,0 +1,110 @@
+@id chapter-3d
+@title 3D Mixed numbers and improper fractions
+@hardest last
+@crop intro 1 106 412 727 364
+@crop i2m 1 106 785 727 327
+@crop m2i 2 86 133 727 268
+@crop ex1 2 86 432 727 253
+@crop ex2 2 86 710 727 233
+@crop hints 2 86 963 727 152
+@crop q4a 3 146 811 442 78
+@crop q4b 3 146 907 435 80
+@crop q4c 3 146 1001 494 73
+@crop q4d 3 146 1092 495 69
+@crop line6 4 124 279 706 38
+@crop asha 5 122 152 130 115
+@crop rev 5 145 392 130 105
+@crop ans6 6 478 680 358 77
+@s Understanding and Fluency
+@q 1 114 i2m,ex1 Convert each improper fraction to a mixed number.
+a|{7/5}|1{2/5}
+b|{26/3}|8{2/3}
+c|{25/9}|2{7/9}
+d|{43/10}|4{3/10}
+e|{75/8}|9{3/8}
+f|{88/13}|6{10/13}
+g|{22/7}|3{1/7}
+h|{17/4}|4{1/4}
+i|{49/6}|8{1/6}
+j|{50/11}|4{6/11}
+k|{67/5}|13{2/5}
+l|{111/2}|55{1/2}
+@q 2 114 m2i,ex2 Convert each mixed number to an improper fraction.
+a|1{2/9}|{11/9}
+b|3{1/6}|{19/6}
+c|5{8/9}|{53/9}
+d|2{6/11}|{28/11}
+e|10{4/5}|{54/5}
+f|8{3/4}|{35/4}
+g|2{3/7}|{17/7}
+h|12{1/3}|{37/3}
+i|4{5/8}|{37/8}
+j|5{3/10}|{53/10}
+k|7{1/12}|{85/12}
+l|2{4/15}|{34/15}
+@q 3 114 i2m,m2i State whether the following statements are true or false.
+a|To convert an improper fraction to a mixed number, divide the numerator by the denominator, write down the whole number answer and place the remainder over the denominator.|True
+b|An improper fraction is smaller than 1.|False
+c|A mixed number can have an improper fraction part.|False
+d|{45/18} ≠ 2{8/16}|False
+e|An improper fraction can be simplified before or after converting it to a mixed number.|True
+@q 4 114 intro Write an inequality that compares the two fractions shown in each diagram. Provide your answers as mixed numbers and improper fractions.
+a|[q4a]|{5/3} > {3/2} or 1{2/3} > 1{1/2}|5/3>3/2;1 2/3>1 1/2
+b|[q4b]|{7/3} < {10/4} or 2{1/3} < 2{1/2}|7/3<10/4;2 1/3<2 1/2
+c|[q4c]|{10/7} < {15/10} or 1{3/7} < 1{1/2}|10/7<15/10;1 3/7<1 1/2
+d|[q4d]|{12/5} > {19/8} or 2{2/5} > 2{3/8}|12/5>19/8;2 2/5>2 3/8
+@q 5 115 m2i,ex2 Convert each fraction to an improper fraction (if necessary) and use the symbols < or > to make a true statement.
+a|2{4/7} ___ {17/7}|{18/7} > {17/7}|>
+b|8{2/3} ___ {28/3}|{26/3} < {28/3}|<
+c|{38/11} ___ 2{6/11}|{38/11} > {28/11}|>
+d|9{4/5} ___ {51/5}|{49/5} < {51/5}|<
+@q 6 115 intro,i2m,ex1 Number line.
+a|Copy the number line and divide each interval into three equal parts. Label each of these parts using mixed numbers.\n[line6]|[ans6]|-
+b|Convert each fraction to a mixed number, simplifying where necessary, and then mark its position on the number line.\ni {23/3}  ii {20/3}  iii 5{2/6}  iv 7{4/6}  v {24/4}  vi {12/3}\n[line6]|[ans6]|-
+c|Arrange the fractions in ascending order: {23/3}, {20/3}, 5{2/6}, 7{4/6}, {24/4}, {12/3}|{12/3}, 5{2/6}, {24/4}, {20/3}, 7{4/6} = {23/3}|-
+@q 7 115 i2m,ex1 Convert both fractions to mixed numbers and use the < or > symbols to make a true statement.
+a|{28/3} ___ {17/5}|9{1/3} > 3{2/5}|>
+b|{49/6} ___ {38/4}|8{1/6} < 9{2/4}|<
+c|{13/2} ___ {26/9}|6{1/2} > 2{8/9}|>
+d|{28/5} ___ {61/10}|5{3/5} < 6{1/10}|<
+e|{42/7} ___ {63/9}|6 < 7|<
+f|{27/6} ___ {15/4}|4{3/6} > 3{3/4}|>
+g|{32/5} ___ {63/8}|6{2/5} < 7{7/8}|<
+h|{21/2} ___ {41/4}|10{1/2} > 10{1/4}|>
+@s Problem Solving and Reasoning
+@q 8 115 i2m,ex1 Leica buys eight packets of trading cards to share equally with four of her friends.
+a|Write a mixed number to represent how many packets Leica and each of her friends receive.|1{3/5}
+b|If each packet has 20 trading cards, how many cards does each person receive?|32
+@q 9 115 i2m,ex1 Sava is on a week-long camping trip with five friends. He has bought nine packets of marshmallows to toast on the campfire each night.
+a|Write a mixed number to represent how many packets of marshmallows are allocated to each person.|1{1/2}
+b|If each packet contains 10 marshmallows, how many does each person receive?|15
+@q 10 115 m2i,i2m,ex2,ex1 The following conversions have mistakes. Explain the mistake and correct the calculation.
+a|3{1/5} = {3 + 1/5} = {4/5}|Added the whole number to the numerator without first multiplying it by the denominator.\n3{1/5} = {3 × 5 + 1/5} = {16/5}|-
+b|{14/5} = 3{1/5}|Miscalculated the division 14 ÷ 5 as 3 remainder 1 (14 is one less than 3 × 5 = 15 not one more).\n{14/5} = 2{4/5}|-
+c|6{2/3} = {2/6 × 2 + 3} = {2/15}|Added the whole number multiplied by the numerator to the denominator.\n6{2/3} = {6 × 3 + 2/3} = {20/3}|-
+d|3{4/7} = {7/25}|Assumed that fractions always have a smaller numerator than denominator.\n3{4/7} = {25/7}|-
+@q 11 115 m2i,ex2 Darius is a chocaholic. His favourite type of chocolate comes in a block of 24 pieces.
+-|One day Darius ate 2{2/3} blocks of chocolate. Determine how many pieces of chocolate Darius ate.|64 pieces|64;64 pieces
+@q 12 116 m2i,ex2,i2m,ex1 Asha wrote the following calculation to convert 2{4/7} to an improper fraction:\n[asha]
+a i|Use this method to write 3{2/5} as an improper fraction.|{17/5}
+a ii|Use this method to write 1{6/17} as an improper fraction.|{23/17}
+a iii|Use this method to write 9{1/2} as an improper fraction.|{19/2}
+a iv|Use this method to write 9{7/10} as an improper fraction.|{97/10}
+b|Explain how the method for converting from a mixed number to an improper fraction in the worked examples relates to the alternative method.|The calculation for the numerator in the worked example is the same as in the alternative method, only it is completed with more steps.|-
+c i|The reverse also works for writing an improper fraction as a mixed number:\n[rev]\nUse this method to write {8/3} as a mixed number.|2{2/3}
+c ii|The reverse also works for writing an improper fraction as a mixed number:\n[rev]\nUse this method to write {17/2} as a mixed number.|8{1/2}
+c iii|The reverse also works for writing an improper fraction as a mixed number:\n[rev]\nUse this method to write {11/6} as a mixed number.|1{5/6}
+c iv|The reverse also works for writing an improper fraction as a mixed number:\n[rev]\nUse this method to write {47/10} as a mixed number.|4{7/10}
+d|Explain how the method for converting from an improper fraction to a mixed number in the worked examples relates to the alternative method.|The alternative method takes out the largest multiple of the denominator and considers the remainder as the numerator of the mixed fraction. This is the same as dividing by the denominator in the worked example method.|-
+@q 13 116 intro,i2m,m2i Georgina, Roisin and Vanessa decide to order large pizzas for a class lunch. Each pizza will be cut into eight equal slices. The girls estimate that each person will eat two slices and there will be a maximum of 22 people.
+a i|Write the number of pizzas required as an improper fraction.|{44/8}
+a ii|Write the number of pizzas required as a mixed number.|5{4/8} (or 5{1/2})|5 4/8;5 1/2
+b|Will each person be able to receive the estimated two slices of pizza if five large pizzas have been ordered?|No, because there will only be 40 slices.|-
+c|The girls’ budget does not allow them to order more than five pizzas. What is the minimum number of equal slices each pizza can be cut into, if everyone is to receive two slices?|9 slices|9;9 slices
+d|What fraction of a pizza will be left over if the pizzas are cut in the way suggested in part c?|{1/9}
+e|On the day of the lunch, three people were away and 4{5/8} of the pizzas were eaten. If each pizza was cut into eight slices, how many slices were eaten?|37 slices|37;37 slices
+@s Challenge
+@q 14 116 i2m,ex1,hints Challenge
+-|Write {69 615/31 122} as a simplified mixed number.|2{9/38}
+@q 15 116 m2i,ex2 There is a mixed number a{b/c}, where a represents a whole number, b represents the numerator and c represents the denominator of a proper fraction.
+-|After converting this mixed number into an improper fraction, the fraction becomes {ab/c}. For example, 9{3/10} = {93/10}. In this case a = 9, b = 3, c = 10. List more fractions like this.|Sample answer: {11/10} = 1{1/10}|-

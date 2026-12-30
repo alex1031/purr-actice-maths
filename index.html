@@ -9,6 +9,7 @@
 <fieldset><legend>Sections</legend><label><input type="checkbox" id="all" checked> Select all</label><div id="sections"></div></fieldset>
 <label>Order <select id="order"><option value="book">Book order</option><option value="hard">Hardest first</option></select></label>
 <label>Start at question number <input id="jump" type="number" min="1" placeholder="optional"></label>
+<fieldset><legend>Mode</legend><label><input type="radio" name="mode" value="free" checked> <b>Free-play</b><br><small>No score. Move back and forth and retry as you like.</small></label><label><input type="radio" name="mode" value="session"> <b>Session</b><br><small>Scored. Go back and retry questions you got wrong. Showing an answer locks that question.</small></label><label><input type="radio" name="mode" value="challenge"> <b>Challenge</b><br><small>Scored. One try per question, and no going back.</small></label></fieldset>
 <button id="go">Start Practice</button><p id="err" role="alert"></p>
 </section>
 <section id="practice" hidden>
@@ -20,5 +21,6 @@
 <nav><button id="prev">Previous</button><button id="home">Choose sections</button><button id="next">Next</button></nav>
 </section></main>
 <dialog id="hint"><div class="speaker"><span class="cat"></span><p>Here’s what your book says.</p></div><div id="hintBody"></div><button id="close">Back to the question</button></dialog>
+<dialog id="summary"><div id="result"></div><button id="done">Back to start</button></dialog>
 <div id="party" hidden><div class="jumper"><p>Purr-fect! Congratulations!</p><span class="cat"></span></div></div>
 <script src="app.js"></script></body></html>

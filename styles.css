@@ -8,7 +8,7 @@ header{display:flex;gap:.75rem;align-items:center;justify-content:center}
 .card,dialog{background:var(--cream);border:2px solid var(--blush);border-radius:1.5rem;padding:1.5rem;box-shadow:0 6px 0 #e4d6c5}
 label{display:block;margin:.6rem 0}fieldset{border:0;background:#eef3ea;border-radius:1rem}
 input,select{font:inherit;color:inherit;padding:.5rem;border:2px solid var(--sage);border-radius:.6rem;background:#fff}
-input[type=checkbox]{accent-color:var(--terra)}
+li,details{margin:.4rem 0}input[type=radio],input[type=checkbox]{accent-color:var(--terra)}
 button{font-size:1rem;cursor:pointer;border:0;border-radius:2rem;padding:.65rem 1.2rem;background:var(--sage);color:var(--ink);margin:.3rem .3rem .3rem 0}
 #go,#check{background:var(--terra);color:#fff}button:disabled{opacity:.4}
 #help{display:block;width:100%;background:var(--blush);margin-top:1rem}

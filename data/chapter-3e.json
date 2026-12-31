@@ -1,0 +1,1245 @@
+{
+ "sections": [
+  {
+   "sectionId": "sec-1",
+   "sectionTitle": "Understanding and Fluency",
+   "questions": [
+    {
+     "number": 1,
+     "part": "a",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n1 + {1/4}",
+     "answer": "1{1/4}",
+     "accept": [
+      "1 1/4"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "b",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n2 + {1/2}",
+     "answer": "2{1/2}",
+     "accept": [
+      "2 1/2"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "c",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n{3/5} + 3",
+     "answer": "3{3/5}",
+     "accept": [
+      "3 3/5"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "d",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n12 − {1/3}",
+     "answer": "11{2/3}",
+     "accept": [
+      "11 2/3"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "e",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n5 − {7/12}",
+     "answer": "4{5/12}",
+     "accept": [
+      "4 5/12"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "f",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n13 − {1/13}",
+     "answer": "12{12/13}",
+     "accept": [
+      "12 12/13"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "g",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n2 + 4{2/3}",
+     "answer": "6{2/3}",
+     "accept": [
+      "6 2/3"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "h",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n3 + 2{1/2}",
+     "answer": "5{1/2}",
+     "accept": [
+      "5 1/2"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "i",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n4{3/5} + 3",
+     "answer": "7{3/5}",
+     "accept": [
+      "7 3/5"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "j",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n2 − 1{11/33}",
+     "answer": "{2/3}",
+     "accept": [
+      "2/3"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "k",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n53 − 28{3/12}",
+     "answer": "24{3/4}",
+     "accept": [
+      "24 3/4"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 1,
+     "part": "l",
+     "question": "Find the result of each of these. Write your answer as a mixed number if possible.\n30 − 3{2/13}",
+     "answer": "26{11/13}",
+     "accept": [
+      "26 11/13"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 121
+    },
+    {
+     "number": 2,
+     "part": "a",
+     "question": "Find the result of each sum. Simplify and give your answer as a mixed number if possible.\n{1/5} + {2/5}",
+     "answer": "{3/5}",
+     "accept": [
+      "3/5"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 2,
+     "part": "b",
+     "question": "Find the result of each sum. Simplify and give your answer as a mixed number if possible.\n{4/7} + {2/7}",
+     "answer": "{6/7}",
+     "accept": [
+      "6/7"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 2,
+     "part": "c",
+     "question": "Find the result of each sum. Simplify and give your answer as a mixed number if possible.\n{5/12} + {3/12}",
+     "answer": "{2/3}",
+     "accept": [
+      "2/3"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 2,
+     "part": "d",
+     "question": "Find the result of each sum. Simplify and give your answer as a mixed number if possible.\n{5/18} + {6/18}",
+     "answer": "{11/18}",
+     "accept": [
+      "11/18"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 2,
+     "part": "e",
+     "question": "Find the result of each sum. Simplify and give your answer as a mixed number if possible.\n{3/37} + {16/37}",
+     "answer": "{19/37}",
+     "accept": [
+      "19/37"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 2,
+     "part": "f",
+     "question": "Find the result of each sum. Simplify and give your answer as a mixed number if possible.\n{9/23} + {16/23}",
+     "answer": "1{2/23}",
+     "accept": [
+      "1 2/23"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 2,
+     "part": "g",
+     "question": "Find the result of each sum. Simplify and give your answer as a mixed number if possible.\n{15/11} + {2/11} + {8/11}",
+     "answer": "2{3/11}",
+     "accept": [
+      "2 3/11"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 2,
+     "part": "h",
+     "question": "Find the result of each sum. Simplify and give your answer as a mixed number if possible.\n{2/13} + {4/13} + {5/13}",
+     "answer": "{11/13}",
+     "accept": [
+      "11/13"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 2,
+     "part": "i",
+     "question": "Find the result of each sum. Simplify and give your answer as a mixed number if possible.\n{23/100} + {7/100} + {14/100}",
+     "answer": "{11/25}",
+     "accept": [
+      "11/25"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 3,
+     "part": "a",
+     "question": "Find the result of each difference. Simplify and give your answer as a mixed number if possible.\n{11/7} − {5/7}",
+     "answer": "{6/7}",
+     "accept": [
+      "6/7"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 3,
+     "part": "b",
+     "question": "Find the result of each difference. Simplify and give your answer as a mixed number if possible.\n{25/21} − {8/21}",
+     "answer": "{17/21}",
+     "accept": [
+      "17/21"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 3,
+     "part": "c",
+     "question": "Find the result of each difference. Simplify and give your answer as a mixed number if possible.\n{19/13} − {5/13}",
+     "answer": "1{1/13}",
+     "accept": [
+      "1 1/13"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 3,
+     "part": "d",
+     "question": "Find the result of each difference. Simplify and give your answer as a mixed number if possible.\n{13/15} − {3/15}",
+     "answer": "{2/3}",
+     "accept": [
+      "2/3"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 3,
+     "part": "e",
+     "question": "Find the result of each difference. Simplify and give your answer as a mixed number if possible.\n{26/27} − {25/27}",
+     "answer": "{1/27}",
+     "accept": [
+      "1/27"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 3,
+     "part": "f",
+     "question": "Find the result of each difference. Simplify and give your answer as a mixed number if possible.\n{21/33} − {5/33}",
+     "answer": "{16/33}",
+     "accept": [
+      "16/33"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 3,
+     "part": "g",
+     "question": "Find the result of each difference. Simplify and give your answer as a mixed number if possible.\n{48/17} − {13/17} − {10/17}",
+     "answer": "1{8/17}",
+     "accept": [
+      "1 8/17"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 3,
+     "part": "h",
+     "question": "Find the result of each difference. Simplify and give your answer as a mixed number if possible.\n{55/3} − {47/3} − {7/3}",
+     "answer": "{1/3}",
+     "accept": [
+      "1/3"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 3,
+     "part": "i",
+     "question": "Find the result of each difference. Simplify and give your answer as a mixed number if possible.\n{21/8} − {2/8} − {15/8}",
+     "answer": "{1/2}",
+     "accept": [
+      "1/2"
+     ],
+     "helpExplanation": "[like]",
+     "workedExample": "[ex1]",
+     "sourcePage": 121
+    },
+    {
+     "number": 4,
+     "part": "a",
+     "question": "Find the result of each of these. Simplify your answer.\n{2/3} + {1/6}",
+     "answer": "{5/6}",
+     "accept": [
+      "5/6"
+     ],
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 121
+    },
+    {
+     "number": 4,
+     "part": "b",
+     "question": "Find the result of each of these. Simplify your answer.\n{2/12} + {5/6}",
+     "answer": "1",
+     "accept": [
+      "1"
+     ],
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 121
+    },
+    {
+     "number": 4,
+     "part": "c",
+     "question": "Find the result of each of these. Simplify your answer.\n{1/2} − {3/8}",
+     "answer": "{1/8}",
+     "accept": [
+      "1/8"
+     ],
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 121
+    },
+    {
+     "number": 4,
+     "part": "d",
+     "question": "Find the result of each of these. Simplify your answer.\n{3/4} − {3/16}",
+     "answer": "{9/16}",
+     "accept": [
+      "9/16"
+     ],
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 121
+    },
+    {
+     "number": 4,
+     "part": "e",
+     "question": "Find the result of each of these. Simplify your answer.\n{2/15} + {4/5}",
+     "answer": "{14/15}",
+     "accept": [
+      "14/15"
+     ],
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 121
+    },
+    {
+     "number": 4,
+     "part": "f",
+     "question": "Find the result of each of these. Simplify your answer.\n{4/30} + {7/10}",
+     "answer": "{5/6}",
+     "accept": [
+      "5/6"
+     ],
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 121
+    },
+    {
+     "number": 4,
+     "part": "g",
+     "question": "Find the result of each of these. Simplify your answer.\n{5/8} − {5/48}",
+     "answer": "{25/48}",
+     "accept": [
+      "25/48"
+     ],
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 121
+    },
+    {
+     "number": 4,
+     "part": "h",
+     "question": "Find the result of each of these. Simplify your answer.\n{3/26} + {1/13}",
+     "answer": "{5/26}",
+     "accept": [
+      "5/26"
+     ],
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 121
+    },
+    {
+     "number": 4,
+     "part": "i",
+     "question": "Find the result of each of these. Simplify your answer.\n{17/23} − {1/69}",
+     "answer": "{50/69}",
+     "accept": [
+      "50/69"
+     ],
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 121
+    },
+    {
+     "number": 5,
+     "part": "a",
+     "question": "Find the result of each of these.\n{1/2} + {2/3}",
+     "answer": "1{1/6}",
+     "accept": [
+      "1 1/6",
+      "7/6"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 5,
+     "part": "b",
+     "question": "Find the result of each of these.\n{3/5} − {1/4}",
+     "answer": "{7/20}",
+     "accept": [
+      "7/20"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 5,
+     "part": "c",
+     "question": "Find the result of each of these.\n{3/8} + {5/6}",
+     "answer": "1{5/24}",
+     "accept": [
+      "1 5/24",
+      "29/24"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 5,
+     "part": "d",
+     "question": "Find the result of each of these.\n{5/9} − {1/2}",
+     "answer": "{1/18}",
+     "accept": [
+      "1/18"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 5,
+     "part": "e",
+     "question": "Find the result of each of these.\n{3/4} + {2/3}",
+     "answer": "1{5/12}",
+     "accept": [
+      "1 5/12",
+      "17/12"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 5,
+     "part": "f",
+     "question": "Find the result of each of these.\n{1/3} − {1/5}",
+     "answer": "{2/15}",
+     "accept": [
+      "2/15"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 5,
+     "part": "g",
+     "question": "Find the result of each of these.\n{4/7} + {1/2}",
+     "answer": "1{1/14}",
+     "accept": [
+      "1 1/14",
+      "15/14"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 5,
+     "part": "h",
+     "question": "Find the result of each of these.\n{5/6} − {3/5}",
+     "answer": "{7/30}",
+     "accept": [
+      "7/30"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 5,
+     "part": "i",
+     "question": "Find the result of each of these.\n{6/7} − {1/3}",
+     "answer": "{11/21}",
+     "accept": [
+      "11/21"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 6,
+     "part": "a",
+     "question": "Find the result of each of these.\n{2/3} + {11/12} + {3/4}",
+     "answer": "2{1/3}",
+     "accept": [
+      "2 1/3",
+      "7/3"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 6,
+     "part": "b",
+     "question": "Find the result of each of these.\n{3/5} + {13/20} + {12/15}",
+     "answer": "2{1/20}",
+     "accept": [
+      "2 1/20",
+      "41/20"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 6,
+     "part": "c",
+     "question": "Find the result of each of these.\n{7/8} + {5/3} − {5/12}",
+     "answer": "2{1/8}",
+     "accept": [
+      "2 1/8",
+      "17/8"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 6,
+     "part": "d",
+     "question": "Find the result of each of these.\n{5/6} − {1/2} + {3/8}",
+     "answer": "{17/24}",
+     "accept": [
+      "17/24"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 6,
+     "part": "e",
+     "question": "Find the result of each of these.\n{21/5} + {8/3} − {13/10}",
+     "answer": "5{17/30}",
+     "accept": [
+      "5 17/30",
+      "167/30"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 6,
+     "part": "f",
+     "question": "Find the result of each of these.\n{8/5} − {11/8} + {1/4}",
+     "answer": "{19/40}",
+     "accept": [
+      "19/40"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 7,
+     "part": "a",
+     "question": "i {2/5} − {1/4}   ii {3/5} + {1/4}   iii {2/5} + {1/4}   iv {3/5} − {1/4}\n[q7]\nMatch the following diagrams with the correct calculation. Determine which diagram and which calculation does not have a match.",
+     "answer": "i & III, iii & I, iv & II; ii and IV do not match",
+     "accept": null,
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 7,
+     "part": "b i",
+     "question": "i {2/5} − {1/4}   ii {3/5} + {1/4}   iii {2/5} + {1/4}   iv {3/5} − {1/4}\n[q7]\nWrite the answer to calculation i. Use the diagrams to assist you.",
+     "answer": "{3/20}",
+     "accept": [
+      "3/20"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 7,
+     "part": "b ii",
+     "question": "i {2/5} − {1/4}   ii {3/5} + {1/4}   iii {2/5} + {1/4}   iv {3/5} − {1/4}\n[q7]\nWrite the answer to calculation ii. Use the diagrams to assist you.",
+     "answer": "{17/20}",
+     "accept": [
+      "17/20"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 7,
+     "part": "b iii",
+     "question": "i {2/5} − {1/4}   ii {3/5} + {1/4}   iii {2/5} + {1/4}   iv {3/5} − {1/4}\n[q7]\nWrite the answer to calculation iii. Use the diagrams to assist you.",
+     "answer": "{13/20}",
+     "accept": [
+      "13/20"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 7,
+     "part": "b iv",
+     "question": "i {2/5} − {1/4}   ii {3/5} + {1/4}   iii {2/5} + {1/4}   iv {3/5} − {1/4}\n[q7]\nWrite the answer to calculation iv. Use the diagrams to assist you.",
+     "answer": "{7/20}",
+     "accept": [
+      "7/20"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 7,
+     "part": "c",
+     "question": "i {2/5} − {1/4}   ii {3/5} + {1/4}   iii {2/5} + {1/4}   iv {3/5} − {1/4}\n[q7]\nWrite a calculation and its answer for the diagram without a match.",
+     "answer": "{3/4} − {1/5} = {11/20}",
+     "accept": null,
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 7,
+     "part": "d",
+     "question": "i {2/5} − {1/4}   ii {3/5} + {1/4}   iii {2/5} + {1/4}   iv {3/5} − {1/4}\n[q7]\nDraw a diagram (fraction wall or number line) for the calculation without a match.",
+     "answer": "[ans7d]",
+     "accept": null,
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 122
+    },
+    {
+     "number": 8,
+     "part": "a",
+     "question": "Find the result of each of these.\n3{2/5} + 4{1/5}",
+     "answer": "7{3/5}",
+     "accept": [
+      "7 3/5",
+      "38/5"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 8,
+     "part": "b",
+     "question": "Find the result of each of these.\n6{4/5} − 3{2/5}",
+     "answer": "3{2/5}",
+     "accept": [
+      "3 2/5",
+      "17/5"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 8,
+     "part": "c",
+     "question": "Find the result of each of these.\n2{8/11} + 1{5/11}",
+     "answer": "4{2/11}",
+     "accept": [
+      "4 2/11",
+      "46/11"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 8,
+     "part": "d",
+     "question": "Find the result of each of these.\n8{1/9} − 4{4/9}",
+     "answer": "3{2/3}",
+     "accept": [
+      "3 2/3",
+      "11/3"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 8,
+     "part": "e",
+     "question": "Find the result of each of these.\n12{2/3} − 2{1/3} − 8{2/3}",
+     "answer": "1{2/3}",
+     "accept": [
+      "1 2/3",
+      "5/3"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 8,
+     "part": "f",
+     "question": "Find the result of each of these.\n3{2/5} + 4{1/5} + 1{4/5}",
+     "answer": "9{2/5}",
+     "accept": [
+      "9 2/5",
+      "47/5"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 8,
+     "part": "g",
+     "question": "Find the result of each of these.\n6{5/12} + 2{1/12} − 7{11/12}",
+     "answer": "{7/12}",
+     "accept": [
+      "7/12"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 8,
+     "part": "h",
+     "question": "Find the result of each of these.\n3{1/8} + 2{5/8} − 1{7/8}",
+     "answer": "3{7/8}",
+     "accept": [
+      "3 7/8",
+      "31/8"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 9,
+     "part": "a",
+     "question": "Find the result of each of these.\n2{2/3} + 1{1/2}",
+     "answer": "4{1/6}",
+     "accept": [
+      "4 1/6",
+      "25/6"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 9,
+     "part": "b",
+     "question": "Find the result of each of these.\n4{4/7} − 1{2/3}",
+     "answer": "2{19/21}",
+     "accept": [
+      "2 19/21",
+      "61/21"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 9,
+     "part": "c",
+     "question": "Find the result of each of these.\n3{2/5} + 2{1/4}",
+     "answer": "5{13/20}",
+     "accept": [
+      "5 13/20",
+      "113/20"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 9,
+     "part": "d",
+     "question": "Find the result of each of these.\n5{2/3} − 3{4/5}",
+     "answer": "1{13/15}",
+     "accept": [
+      "1 13/15",
+      "28/15"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 9,
+     "part": "e",
+     "question": "Find the result of each of these.\n6{5/6} − 4{3/10}",
+     "answer": "2{8/15}",
+     "accept": [
+      "2 8/15",
+      "38/15"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 9,
+     "part": "f",
+     "question": "Find the result of each of these.\n3{2/14} + 2{2/21}",
+     "answer": "5{5/21}",
+     "accept": [
+      "5 5/21",
+      "110/21"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 9,
+     "part": "g",
+     "question": "Find the result of each of these.\n1{5/6} + 5{1/2}",
+     "answer": "7{1/3}",
+     "accept": [
+      "7 1/3",
+      "22/3"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 9,
+     "part": "h",
+     "question": "Find the result of each of these.\n4{1/6} − 2{7/24}",
+     "answer": "1{7/8}",
+     "accept": [
+      "1 7/8",
+      "15/8"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 10,
+     "part": "a",
+     "question": "Find the result of each of these.\n{8/3} + 5 + 1{1/8}",
+     "answer": "8{19/24}",
+     "accept": [
+      "8 19/24",
+      "211/24"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 10,
+     "part": "b",
+     "question": "Find the result of each of these.\n1{1/7} + 2{1/2} − 3{5/14}",
+     "answer": "{2/7}",
+     "accept": [
+      "2/7"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 10,
+     "part": "c",
+     "question": "Find the result of each of these.\n{28/5} − 4{1/7} + 1{1/2}",
+     "answer": "2{67/70}",
+     "accept": [
+      "2 67/70",
+      "207/70"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    },
+    {
+     "number": 10,
+     "part": "d",
+     "question": "Find the result of each of these.\n3{5/12} − {10/5} + {17/6}",
+     "answer": "4{1/4}",
+     "accept": [
+      "4 1/4",
+      "17/4"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 122
+    }
+   ]
+  },
+  {
+   "sectionId": "sec-2",
+   "sectionTitle": "Problem Solving and Reasoning",
+   "questions": [
+    {
+     "number": 11,
+     "part": "a",
+     "question": "Dean completed a 10 km run in {5/7} of an hour, while Mark completed the run in {3/4} of an hour.\nWhich runner was faster?",
+     "answer": "Dean",
+     "accept": [
+      "Dean"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 123
+    },
+    {
+     "number": 11,
+     "part": "b",
+     "question": "Dean completed a 10 km run in {5/7} of an hour, while Mark completed the run in {3/4} of an hour.\nWhat was the difference between the two times?",
+     "answer": "{1/28} of an hour",
+     "accept": [
+      "1/28",
+      "1/28 of an hour",
+      "1/28 hour"
+     ],
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 123
+    },
+    {
+     "number": 12,
+     "part": "",
+     "question": "A factory worker is employed to make T-shirts. On average, each T-shirt takes 3{1/2} minutes for cutting, 2{4/5} minutes for sewing and 4{1/6} minutes for finishing.\nWhat is the total time required to make one T-shirt?",
+     "answer": "10{7/15} minutes",
+     "accept": [
+      "10 7/15",
+      "10 7/15 minutes",
+      "157/15"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 123
+    },
+    {
+     "number": 13,
+     "part": "a",
+     "question": "Explain why the following calculations are wrong.\n{3/4} + {3/4} = {6/8}",
+     "answer": "The calculation added both the numerators and the denominators. When adding like fractions, only add the numerators and keep the denominator the same.",
+     "accept": null,
+     "helpExplanation": "[like][unlike][hints]",
+     "workedExample": "[ex1]",
+     "sourcePage": 123
+    },
+    {
+     "number": 13,
+     "part": "b",
+     "question": "Explain why the following calculations are wrong.\n{3/8} − {1/2} − {1/3} = {1/3}",
+     "answer": "The calculation subtracted both the numerators and the denominators. When subtracting unlike fractions, fractions need to be converted to equivalent fractions with a common denominator before being subtracted.",
+     "accept": null,
+     "helpExplanation": "[like][unlike][hints]",
+     "workedExample": "[ex1]",
+     "sourcePage": 123
+    },
+    {
+     "number": 14,
+     "part": "a",
+     "question": "A group of friends organises to catch up for lunch and decides to order pizza. Each person estimates what fraction of a pizza he or she can eat. Luisa can eat {1/3}, Declan {1/2}, Nisa {3/8}, Tomas {2/3} and Christopher {3/2} of a pizza.\nHow many full pizzas will need to be ordered?",
+     "answer": "4",
+     "accept": [
+      "4"
+     ],
+     "helpExplanation": "[unlike][mixed]",
+     "workedExample": "[ex2]",
+     "sourcePage": 123
+    },
+    {
+     "number": 14,
+     "part": "b",
+     "question": "A group of friends organises to catch up for lunch and decides to order pizza. Each person estimates what fraction of a pizza he or she can eat. Luisa can eat {1/3}, Declan {1/2}, Nisa {3/8}, Tomas {2/3} and Christopher {3/2} of a pizza.\nWhat fraction of a pizza will be left over?",
+     "answer": "{5/8}",
+     "accept": [
+      "5/8"
+     ],
+     "helpExplanation": "[unlike][mixed]",
+     "workedExample": "[ex2]",
+     "sourcePage": 123
+    },
+    {
+     "number": 15,
+     "part": "a",
+     "question": "Laila is planning to travel overseas at the end of the year and needs to save money, so she devises a budget. She decides to allocate {2/5} of her weekly pay to living expenses, {1/3} to rent, {1/8} to going out and the remainder to savings.\nCalculate what fraction of Laila’s pay will go towards living expenses, rent and going out.",
+     "answer": "{103/120}",
+     "accept": [
+      "103/120"
+     ],
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 123
+    },
+    {
+     "number": 15,
+     "part": "b",
+     "question": "Laila is planning to travel overseas at the end of the year and needs to save money, so she devises a budget. She decides to allocate {2/5} of her weekly pay to living expenses, {1/3} to rent, {1/8} to going out and the remainder to savings.\nWhat fraction of her pay will go towards savings? Explain your answer.",
+     "answer": "{17/120} will go towards savings.\nThis is the difference between Laila’s pay (1) and her combined expenses.",
+     "accept": null,
+     "helpExplanation": "[unlike][hints]",
+     "workedExample": "[ex2]",
+     "sourcePage": 123
+    },
+    {
+     "number": 16,
+     "part": "",
+     "question": "The total length around the outside of the triangle on the right is 49{2/5} cm.\n[tri]\nThe length measurements of two of the sides are known. What is the length of the unknown side?",
+     "answer": "14{7/10} cm",
+     "accept": [
+      "14 7/10",
+      "14 7/10 cm",
+      "147/10"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 123
+    },
+    {
+     "number": 17,
+     "part": "a",
+     "question": "While on camp, students were required to complete a 21 km bushwalk over three days. They covered 8{2/5} km on the first day and 7{1/3} km on the second day.\nWhat distance will they need to walk on the third day?",
+     "answer": "5{4/15} km",
+     "accept": [
+      "5 4/15",
+      "5 4/15 km",
+      "79/15"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 123
+    },
+    {
+     "number": 17,
+     "part": "b",
+     "question": "While on camp, students were required to complete a 21 km bushwalk over three days. They covered 8{2/5} km on the first day and 7{1/3} km on the second day.\nHow much further did they walk on the first day than on the second?",
+     "answer": "1{1/15} km",
+     "accept": [
+      "1 1/15",
+      "1 1/15 km",
+      "16/15"
+     ],
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 123
+    },
+    {
+     "number": 18,
+     "part": "a",
+     "question": "Complete each of these patterns by filling in the gaps. Explain how the patterns work.\n{2/7}, {5/7}, {8/7}, ______, ______, ______, ______",
+     "answer": "{11/7}, {14/7} (or 2), {17/7}, {20/7}; increases by {3/7} each time.",
+     "accept": null,
+     "helpExplanation": "[like][mixed]",
+     "workedExample": "[ex1][ex3]",
+     "sourcePage": 123
+    },
+    {
+     "number": 18,
+     "part": "b",
+     "question": "Complete each of these patterns by filling in the gaps. Explain how the patterns work.\n10, 11{2/5}, 12{4/5}, ______, ______, ______, ______",
+     "answer": "14{1/5}, 15{3/5}, 17, 18{2/5}; increases by 1{2/5} each time.",
+     "accept": null,
+     "helpExplanation": "[like][mixed]",
+     "workedExample": "[ex1][ex3]",
+     "sourcePage": 123
+    },
+    {
+     "number": 18,
+     "part": "c",
+     "question": "Complete each of these patterns by filling in the gaps. Explain how the patterns work.\n{19/3}, {16/3}, {13/3}, ______, ______, ______, ______",
+     "answer": "{10/3}, {7/3}, {4/3}, {1/3}; decreases by {3/3} (or 1) each time.",
+     "accept": null,
+     "helpExplanation": "[like][mixed]",
+     "workedExample": "[ex1][ex3]",
+     "sourcePage": 123
+    },
+    {
+     "number": 18,
+     "part": "d",
+     "question": "Complete each of these patterns by filling in the gaps. Explain how the patterns work.\n12{14/15}, 10{10/15}, 8{6/15}, ______, ______, ______",
+     "answer": "6{2/15}, 3{13/15}, 1{9/15} (or 1{3/5}); decreases by 2{4/15} each time.",
+     "accept": null,
+     "helpExplanation": "[like][mixed]",
+     "workedExample": "[ex1][ex3]",
+     "sourcePage": 123
+    },
+    {
+     "number": 19,
+     "part": "a",
+     "question": "Use a single pair of brackets to make each equation true.\n{1/2} − {5/8} − {2/5} = {11/40}",
+     "answer": "{1/2} − ({5/8} − {2/5}) = {11/40}",
+     "accept": null,
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex1][ex2]",
+     "sourcePage": 123
+    },
+    {
+     "number": 19,
+     "part": "b",
+     "question": "Use a single pair of brackets to make each equation true.\n{19/28} − {3/7} + {3/14} = {1/28}",
+     "answer": "{19/28} − ({3/7} + {3/14}) = {1/28}",
+     "accept": null,
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex1][ex2]",
+     "sourcePage": 123
+    }
+   ]
+  },
+  {
+   "sectionId": "sec-3",
+   "sectionTitle": "Challenge",
+   "questions": [
+    {
+     "number": 20,
+     "part": "",
+     "question": "Replace each question mark with the difference between the two fractions above it. What will the number at the bottom be?\n[pyramid]\nRepeat this process with {9/1}, {9/2}, {9/3}, {9/4}, {9/5}, {9/6}, {9/7}, {9/8}, {9/9} across the top. What will the number at the bottom of this triangle be?",
+     "answer": "[ans20]\nThe number at the bottom will also be 1.",
+     "accept": null,
+     "helpExplanation": "[unlike]",
+     "workedExample": "[ex2]",
+     "sourcePage": 123
+    },
+    {
+     "number": 21,
+     "part": "",
+     "question": "Create a true statement with the form below using each digit from 1 to 9 once.\n[boxes]",
+     "answer": "Sample answer: 2{4/8} + 7{1/3} = 9{5/6}",
+     "accept": null,
+     "helpExplanation": "[mixed]",
+     "workedExample": "[ex3]",
+     "sourcePage": 123
+    }
+   ]
+  }
+ ],
+ "chapterId": "chapter-3e",
+ "chapterTitle": "3E Adding and subtracting fractions",
+ "hardest": "last"
+}
